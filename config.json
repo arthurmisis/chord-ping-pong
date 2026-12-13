@@ -1,0 +1,1 @@
+{"nodes":1050,"failure_fraction":0.08,"requests":19100,"seeds":[66,166,266],"seconds":600,"refresh_s":30,"step_s":5,"swaps":10,"timeout_ms":3000,"wait_ms":12,"bits":16,"backups_including_primary":3}
